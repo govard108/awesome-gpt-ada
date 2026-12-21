@@ -1,0 +1,44 @@
+name: Suggest a resource
+description: Propose a GPT-Ada resource for the list without opening a pull request.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Page, repository, article, video or thread.
+      placeholder: https://example.com/page
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Official
+        - Access
+        - Benchmarks and leaderboards
+        - News coverage
+        - Analysis
+        - Discussions
+        - Tools and projects
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it add?
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is about the December 2026 GPT-Ada, not OpenAI's older ada models.
+          required: true
+        - label: It is not already on the list.
+          required: true

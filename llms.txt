@@ -1,0 +1,29 @@
+# Awesome GPT-Ada
+
+> Curated list of announcements, access channels, benchmarks, news coverage and discussions about GPT-Ada, the invite-only frontier model OpenAI introduced on December 21, 2026, through its Voyager program. The whole list is one Markdown file, README.md; this index points to its sections.
+
+- Full list as plain Markdown: https://raw.githubusercontent.com/govard108/awesome-gpt-ada/main/README.md. Each section below is a heading in that file.
+- GPT-Ada is available only to selected partners through Codex, the OpenAI API, Microsoft Foundry and GitHub Copilot, all in private preview. Model ID, price and context window are not published.
+- GPT-Ada is unrelated to OpenAI's older `ada` models such as text-embedding-ada-002.
+- Every benchmark on the list was published by OpenAI or a partner and has not been reproduced independently.
+- Entry format: `- [Name](link) - Description.` Markers: 🎖️ official, from OpenAI; 🤝 from a launch or platform partner.
+
+## Official
+
+- [Announcements](https://github.com/govard108/awesome-gpt-ada#announcements): The Voyager launch post, the interest form, the games and physics posts
+- [Safety](https://github.com/govard108/awesome-gpt-ada#safety): The system card addendum with Preparedness ratings
+- [Showcases](https://github.com/govard108/awesome-gpt-ada#showcases): Projects OpenAI and partners built with the model
+- [Videos](https://github.com/govard108/awesome-gpt-ada#videos): Official launch videos
+- [Background](https://github.com/govard108/awesome-gpt-ada#background): Earlier OpenAI posts the launch builds on
+
+## Using the model
+
+- [Access](https://github.com/govard108/awesome-gpt-ada#access): Voyager, Microsoft Foundry and GitHub Copilot private previews
+- [Benchmarks and Leaderboards](https://github.com/govard108/awesome-gpt-ada#benchmarks-and-leaderboards): Public boards that list GPT-Ada or that OpenAI cites
+- [Reported Results](https://github.com/govard108/awesome-gpt-ada#reported-results): Launch-day numbers in one place
+
+## Coverage
+
+- [News Coverage](https://github.com/govard108/awesome-gpt-ada#news-coverage): Press reports on the launch, deals and access
+- [Analysis](https://github.com/govard108/awesome-gpt-ada#analysis): Commentary and investor analysis
+- [Discussions](https://github.com/govard108/awesome-gpt-ada#discussions): Hacker News threads and posts on X
