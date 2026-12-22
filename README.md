@@ -55,7 +55,7 @@ OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager*
 
 ### Showcases
 
-- [jillclimb](https://github.com/openai/jillclimb) 🎖️ - Experimental JavaScript and WebAssembly engine in safe Rust; OpenAI says it was built in two days by about 70 parallel agents.
+- [jillclimb](https://github.com/openai/jillclimb) 🎖️ - Experimental JavaScript and WebAssembly engine in safe Rust; OpenAI says it was built in two days by about 70 parallel agents. ([Browser demo](https://jillclimb.openai.chatgpt.site/))
 - [CRITTERZ game studios](https://nativeforeign.co/) 🤝 - Native Foreign, which made the CRITTERZ game with OpenAI and [Amersia](https://amersia.ai/).
 
 ### Videos
@@ -85,6 +85,7 @@ _Public boards that list GPT-Ada or that OpenAI cites. Scores come from the boar
 - [GDPx](https://gdpx.semianalysis.com/) - SemiAnalysis chip-design benchmark; GPT-Ada leads the public board.
 - [Higgsfield Arena](https://higgsfield.ai/arena?board=llm) 🤝 - Lists GPT-Ada first in Code to Video (LLM), without a score.
 - [PCB Gym](https://pcbgym.diode.computer/) 🤝 - Diode Computers' circuit board design benchmark that OpenAI cites; GPT-Ada is not on the public board yet.
+- [Vals RSI Index](https://www.vals.ai/benchmarks/rsi_index) - Vals AI's index of models doing LLM research on their own; GPT-Ada leads its enwik8 compression and language model training tasks.
 
 ## Reported Results
 
@@ -110,6 +111,10 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [GPT-Ada can build chips, robots and games. OpenAI just won't let you near it.](https://www.digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it/) - Digital Trends on the gap between capability and access.
 - [OpenAI opens its unreleased GPT-Ada model to select partners via Voyager](https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios) - The Next Web with both the critique of paid early access and the counterargument.
 - [OpenAI just released its most capable model yet, but you can't use it](https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it/) - MakeUseOf compares the benchmark claims and asks whether they are like-for-like.
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) - TechCrunch on unclear IP terms for partners, the Vals RSI result and the lack of outside alignment testing.
+- [OpenAI unveils powerful new model GPT-Ada for math, chip and game design](https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program) - VentureBeat with system card numbers, safety regressions against GPT-6.3 Astra and a disputed Higgsfield Arena score.
+- [OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'](https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model) - Tom's Hardware on the chip design and game results.
+- [OpenAI debuts GPT-6.2 Cyber and GPT-Ada](https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/) - Fortune puts GPT-Ada next to GPT-6.2 Cyber and OpenAI's 51 model releases in 2026.
 - [OpenAI launches Voyager to give select partners access to its newest AI model](https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126) - Quartz.
 - [OpenAI introduces GPT-Ada, a powerful new AI model you can't access yet](https://www.neowin.net/news/openai-introduces-gpt-ada-a-powerful-new-ai-model-you-cant-access-yet/) - Neowin.
 - [OpenAI launches GPT-Ada, its powerful new AI model under Voyager program](https://windowsreport.com/openai-launches-gpt-ada-its-powerful-new-ai-model-under-voyager-program/) - Windows Report.
@@ -117,6 +122,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 ## Analysis
 
 - [OpenAI launches Voyager program to sell access to unreleased AI models](https://theinference.org/article/openai-starts-selling-its-unreleased-gpt-ada-model-to-a-hand-picked-list-of-companies) - Investor angle: revenue before the IPO and what the kernel results could mean for GPU demand.
+- [OpenAI Voyager and GPT-Ada: Who Is Getting Access](https://www.datacamp.com/blog/openai-voyager-and-gpt-ada) - DataCamp explainer with a side-by-side table against GPT-6.3 Astra and a comparison with Anthropic's Project Glasswing.
 - [OpenAI Voyager and GPT-Ada: One Hour for a Quest, Two Weeks for a Game Prototype](https://github.com/Quriosity-agent/articles) - Commentary on the game results, in English and Chinese, under `2026-12-21/`.
 
 ## Discussions
@@ -129,4 +135,4 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 
 ## Contributing
 
-There are no community tools, libraries or benchmarks for GPT-Ada yet, because almost nobody can call the model. When they appear, they go here. Read the [contribution guidelines](contributing.md) first, or [suggest a resource](https://github.com/govard108/awesome-gpt-ada/issues/new?template=suggest-a-resource.yml) in an issue.
+There are no community tools or libraries for GPT-Ada yet, because almost nobody can call the model. When they appear, they go here. Read the [contribution guidelines](contributing.md) first, or [suggest a resource](https://github.com/govard108/awesome-gpt-ada/issues/new?template=suggest-a-resource.yml) in an issue.
