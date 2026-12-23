@@ -135,6 +135,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [GPT-Ada's code got three times the work out of Nvidia's chips](https://www.siliconreport.com/gpt-ada-gpu-code-nvidia-amd-tokens-per-dollar) - Silicon Report estimates tokens per dollar on Nvidia and AMD hardware from OpenAI's kernel chart data.
 - [The Gated AI Frontier Has Arrived](https://colinkahl.substack.com/p/the-gated-ai-frontier-has-arrived) - Colin Kahl places Voyager in a three-tier model of frontier access and discusses how governments might formalize it.
 - [GPT-Ada vs. Claude 5.6: Frontier AI Now Comes in Price Tiers](https://dolphinresearch.substack.com/p/gpt-ada-vs-claude-56-frontier-ai) - Longbridge Dolphin Research on Voyager's economics, chip demand, and how the two models split GDPx domains.
+- [OpenAI says GPT-Ada helped produce two physics preprints, one with a supplement written mainly by AI](https://casrai.org/news/openai-gpt-ada-two-physics-preprints-ai-written-supplement-2026) - CASRAI compares how the two papers disclose and check the AI's work, and sets that against arXiv and American Physical Society rules.
 
 ## Discussions
 
