@@ -125,6 +125,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [OpenAI launches Voyager to give select partners access to its newest AI model](https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126) - Quartz.
 - [OpenAI introduces GPT-Ada, a powerful new AI model you can't access yet](https://www.neowin.net/news/openai-introduces-gpt-ada-a-powerful-new-ai-model-you-cant-access-yet/) - Neowin.
 - [OpenAI launches GPT-Ada, its powerful new AI model under Voyager program](https://windowsreport.com/openai-launches-gpt-ada-its-powerful-new-ai-model-under-voyager-program/) - Windows Report.
+- [AI companies are limiting model access: Is frontier AI becoming exclusive?](https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html) - Business Standard sets Voyager against Satya Nadella's and Jamie Dimon's criticism of AI security costs, and weighs open-weight models as an alternative.
 
 ## Analysis
 
