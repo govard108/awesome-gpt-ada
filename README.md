@@ -47,6 +47,7 @@ OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager*
 - [The next generation of game development](https://openai.com/index/next-generation-game-development/) 🎖️ - Two research-preview games built with GPT-Ada in two weeks: a CRITTERZ game and the Unreal Engine prototype Bite Size Town.
 - [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) 🎖️ - Physicists' work on long-standing open problems with the model.
 - [OpenAI Developer Community announcement](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596) 🎖️ - Forum thread for questions about the launch.
+- [Animating worlds](https://openai.com/index/animating-worlds/) 🎖️ - Short film studies made with GPT-Ada through code and 3D tools, with scenes that artists can refine by prompt or edit by hand.
 
 ### Safety
 
