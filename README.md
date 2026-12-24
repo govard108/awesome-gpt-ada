@@ -140,6 +140,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [GPT-Ada vs. Claude 5.6: Frontier AI Now Comes in Price Tiers](https://dolphinresearch.substack.com/p/gpt-ada-vs-claude-56-frontier-ai) - Longbridge Dolphin Research on Voyager's economics, chip demand, and how the two models split GDPx domains.
 - [OpenAI says GPT-Ada helped produce two physics preprints, one with a supplement written mainly by AI](https://casrai.org/news/openai-gpt-ada-two-physics-preprints-ai-written-supplement-2026) - CASRAI compares how the two papers disclose and check the AI's work, and sets that against arXiv and American Physical Society rules.
 - [A robot run by GPT-Ada nailed a Tchaikovsky passage after 20 minutes of practice](https://www.siliconreport.com/gpt-ada-robots-real-world-test-scores) - Silicon Report compares real-robot and simulation scores and shows how much the results depend on the software harness.
+- [OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model](https://ppc.land/openai-rations-gpt-ada-but-chatgpt-already-has-a-critical-cyber-model/) - PPC Land traces the Critical cyber rating through six earlier OpenAI models and compares refusal and jailbreak scores with GPT-6.3 Astra.
 
 ## Discussions
 
