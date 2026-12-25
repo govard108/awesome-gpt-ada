@@ -128,6 +128,8 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [AI companies are limiting model access: Is frontier AI becoming exclusive?](https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html) - Business Standard sets Voyager against Satya Nadella's and Jamie Dimon's criticism of AI security costs, and weighs open-weight models as an alternative.
 - [Epic's Daniel Vogel Used AI GPT-Ada to Build an Impressive Unreal Engine 5.9 Recreation of Malé in Four Days](https://wccftech.com/epic-daniel-vogel-ai-gpt-ada-male-maldives-gta-6/) - Wccftech on a hobby project by Epic's COO, with object counts and the limits Vogel ran into.
 - [Best AI models get locked away from most users](https://techcentral.co.za/frontier-ai-access-restricted-openai-anthropic/289798/) - TechCentral sets GPT-Ada's gating beside Anthropic's restricted models, the US executive order on pre-release access and two bills in Congress.
+- [Cadence Stock Just Had Its Worst Day Since December 2008](https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/) - 24/7 Wall St. on the December 22 selloff in chip design software, weighing GPT-Ada against the export bill and other suggested causes.
+- [Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did](https://247wallst.com/investing/2026/12/23/analyst-says-openai-hit-chip-stocks-harder-than-congress-did-heres-why-amd-could-benefit/) - 24/7 Wall St. relays Wedbush's view that the kernel results weighed on chip stocks more than the export bill did.
 
 ## Analysis
 
@@ -143,6 +145,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [A robot run by GPT-Ada nailed a Tchaikovsky passage after 20 minutes of practice](https://www.siliconreport.com/gpt-ada-robots-real-world-test-scores) - Silicon Report compares real-robot and simulation scores and shows how much the results depend on the software harness.
 - [OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model](https://ppc.land/openai-rations-gpt-ada-but-chatgpt-already-has-a-critical-cyber-model/) - PPC Land traces the Critical cyber rating through six earlier OpenAI models and compares refusal and jailbreak scores with GPT-6.3 Astra.
 - [GPT-Ada Rehashes a Solved CPU Design Problem. Can It Reach the Chip Backend?](https://futurumgroup.com/insights/gpt-ada-rehashes-a-solved-cpu-design-problem-can-it-reach-the-chip-backend/) - Futurum compares the RISC-V result with open-source cores and commercial chip design tools, and lists what OpenAI left undisclosed.
+- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) - Peter Woit, a longtime string theory critic, rejects the M-theory preprint's research program but not Craig's chiral fermion work.
 
 ## Discussions
 
@@ -152,6 +155,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [OpenAI on X: safety](https://x.com/OpenAI/status/2135014462595944703) 🎖️ - Safety testing and the system card addendum.
 - [Higgsfield on X](https://x.com/higgsfield_ai/status/2135022621385441312) 🤝 - GPT-Ada's debut on Higgsfield Arena.
 - [Noam Brown on X](https://x.com/polynoamial/status/2135017304492564807) - OpenAI researcher on a poker bot the model built in 48 hours, its new bet-sizing method, and results against GTO Wizard with confidence intervals.
+- [The Anti-Singularity](https://news.ycombinator.com/item?id=50991498) - Hacker News thread on Peter Woit's criticism of the M-theory result.
 
 ## Contributing
 
