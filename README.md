@@ -127,6 +127,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [OpenAI launches GPT-Ada, its powerful new AI model under Voyager program](https://windowsreport.com/openai-launches-gpt-ada-its-powerful-new-ai-model-under-voyager-program/) - Windows Report.
 - [AI companies are limiting model access: Is frontier AI becoming exclusive?](https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html) - Business Standard sets Voyager against Satya Nadella's and Jamie Dimon's criticism of AI security costs, and weighs open-weight models as an alternative.
 - [Epic's Daniel Vogel Used AI GPT-Ada to Build an Impressive Unreal Engine 5.9 Recreation of Malé in Four Days](https://wccftech.com/epic-daniel-vogel-ai-gpt-ada-male-maldives-gta-6/) - Wccftech on a hobby project by Epic's COO, with object counts and the limits Vogel ran into.
+- [Best AI models get locked away from most users](https://techcentral.co.za/frontier-ai-access-restricted-openai-anthropic/289798/) - TechCentral sets GPT-Ada's gating beside Anthropic's restricted models, the US executive order on pre-release access and two bills in Congress.
 
 ## Analysis
 
@@ -141,6 +142,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [OpenAI says GPT-Ada helped produce two physics preprints, one with a supplement written mainly by AI](https://casrai.org/news/openai-gpt-ada-two-physics-preprints-ai-written-supplement-2026) - CASRAI compares how the two papers disclose and check the AI's work, and sets that against arXiv and American Physical Society rules.
 - [A robot run by GPT-Ada nailed a Tchaikovsky passage after 20 minutes of practice](https://www.siliconreport.com/gpt-ada-robots-real-world-test-scores) - Silicon Report compares real-robot and simulation scores and shows how much the results depend on the software harness.
 - [OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model](https://ppc.land/openai-rations-gpt-ada-but-chatgpt-already-has-a-critical-cyber-model/) - PPC Land traces the Critical cyber rating through six earlier OpenAI models and compares refusal and jailbreak scores with GPT-6.3 Astra.
+- [GPT-Ada Rehashes a Solved CPU Design Problem. Can It Reach the Chip Backend?](https://futurumgroup.com/insights/gpt-ada-rehashes-a-solved-cpu-design-problem-can-it-reach-the-chip-backend/) - Futurum compares the RISC-V result with open-source cores and commercial chip design tools, and lists what OpenAI left undisclosed.
 
 ## Discussions
 
