@@ -11,7 +11,7 @@
 
 OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager**, a program that gives selected companies and research groups early access to unreleased models. GPT-Ada is not in ChatGPT and has no public API: approved partners reach it through Codex, the OpenAI API and partner platforms. OpenAI rates it **Critical** for cybersecurity under its Preparedness Framework, the main reason given for the gated rollout.
 
-- **Access:** invitation only, through Voyager. Private previews run in Microsoft Foundry, GitHub Copilot and Amazon Bedrock.
+- **Access:** invitation only, through Voyager. Private previews run in Microsoft Foundry, GitHub Copilot and Amazon Bedrock, and invited customers can use it on Google Cloud.
 - **Launch partners named by OpenAI:** AMD, Epic Games, Shopify, Higgsfield and Diode Computers. Press reports add Mazda and Datadog.
 - **Price:** not published. Press reports describe paid, usage-based deals, possibly with revenue sharing.
 - **Model ID, context window, release date for everyone else:** not published.
@@ -82,6 +82,7 @@ _Every channel is a private preview. Each one reviews the use case before granti
 - [Microsoft Foundry](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/) 🤝 - Private preview with Global Standard and Data Zone Standard (US, EU) deployments. ([Interest form](https://aka.ms/trustedaccessinterest))
 - [GitHub Copilot](https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) 🤝 - Private preview for selected Copilot Business and Enterprise customers, in IDEs, the CLI, the cloud agent and github.com.
 - [Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/) 🤝 - Gated preview for AWS customers; OpenAI manages access, and current participants have already been notified.
+- [Google Cloud](https://x.com/googlecloud/status/2135032264203604356) 🤝 - Announcement on X: invited enterprise customers can run approved applications with GPT-Ada on Google Cloud.
 
 ## Benchmarks and Leaderboards
 
