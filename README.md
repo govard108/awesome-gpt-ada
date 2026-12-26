@@ -94,6 +94,7 @@ _Public boards that list GPT-Ada or that OpenAI cites. Scores come from the boar
 - [Vals RSI Index](https://www.vals.ai/benchmarks/rsi_index) - Vals AI's index of models doing LLM research on their own; GPT-Ada leads its enwik8 compression and language model training tasks.
 - [Epoch AI: GPT-Ada](https://epoch.ai/models/gpt-ada) - Scorecard with the Epoch Capabilities Index, FrontierMath and game benchmarks, next to GPT-6.3 Astra, Claude Fable 5.2 and Gemini 4 Neon.
 - [Vals AI: GPT-Ada](https://www.vals.ai/models/openai_gpt-ada) - Model page with the overall RSI Index score and run settings; lists a 1M context window and 128k maximum output tokens.
+- [InferenceX: GPT-Ada kernels on MI355X](https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada) - SemiAnalysis preview run of Kimi K3.1 Pro; the AMD chip gets 2.09x the performance per dollar of the best public GB300 NVL72 setup at 571 tokens/s per user. ([GB300 run](https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-gb300-gpt-ada))
 
 ## Reported Results
 
@@ -131,6 +132,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [Best AI models get locked away from most users](https://techcentral.co.za/frontier-ai-access-restricted-openai-anthropic/289798/) - TechCentral sets GPT-Ada's gating beside Anthropic's restricted models, the US executive order on pre-release access and two bills in Congress.
 - [Cadence Stock Just Had Its Worst Day Since December 2008](https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/) - 24/7 Wall St. on the December 22 selloff in chip design software, weighing GPT-Ada against the export bill and other suggested causes.
 - [Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did](https://247wallst.com/investing/2026/12/23/analyst-says-openai-hit-chip-stocks-harder-than-congress-did-heres-why-amd-could-benefit/) - 24/7 Wall St. relays Wedbush's view that the kernel results weighed on chip stocks more than the export bill did.
+- [OpenAI launches invite-only Voyager program to build custom AI with enterprises](https://www.computerworld.com/article/4264281/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises-2.html) - Computerworld with Forrester, Omdia and Cybermedia Research analysts on how Voyager could compete with IT services firms.
 
 ## Analysis
 
