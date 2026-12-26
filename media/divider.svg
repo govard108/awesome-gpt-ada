@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" role="img" aria-label="Back to contents">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#2fcfa8" stop-opacity="0"/><stop offset="1" stop-color="#2fcfa8" stop-opacity=".7"/></linearGradient>
+    <linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#2fcfa8" stop-opacity=".7"/><stop offset="1" stop-color="#2fcfa8" stop-opacity="0"/></linearGradient>
+    <linearGradient id="d" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5ff5cf"/><stop offset="1" stop-color="#0e8f74"/></linearGradient>
+  </defs>
+  <rect x="60" y="15" width="355" height="1.5" fill="url(#l)"/>
+  <rect x="465" y="15" width="355" height="1.5" fill="url(#r)"/>
+  <path d="M426 14L440 6M426 14L440 22M440 6L454 14M440 22L454 14" stroke="#2fcfa8" stroke-width="1.500" fill="none"/>
+  <circle cx="426" cy="14" r="3.500" fill="url(#d)"/>
+  <circle cx="440" cy="6" r="3.500" fill="url(#d)"/>
+  <circle cx="440" cy="22" r="3.500" fill="url(#d)"/>
+  <circle cx="454" cy="14" r="3.500" fill="url(#d)"/>
+  <text x="440" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8b8389">back to contents</text>
+</svg>
