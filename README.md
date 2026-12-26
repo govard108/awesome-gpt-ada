@@ -23,9 +23,9 @@
 OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager**, a program that gives selected companies and research groups early access to unreleased models. GPT-Ada is not in ChatGPT and has no public API: approved partners reach it through Codex, the OpenAI API and partner platforms. OpenAI rates it **Critical** for cybersecurity under its Preparedness Framework, the main reason given for the gated rollout.
 
 <p align="center">
-  <a href="media/awesome-gpt-ada-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what OpenAI reports about GPT-Ada. Six results with one figure each"></a>
+  <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-gpt-ada@main/media/awesome-gpt-ada-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what OpenAI reports about GPT-Ada. Six results with one figure each"></a>
   <br>
-  <sub>▶ <a href="media/awesome-gpt-ada-wide.mp4">Watch the 20-second video with sound</a></sub>
+  <sub>▶ <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-gpt-ada@main/media/awesome-gpt-ada-wide.mp4">Watch the 20-second video with sound</a></sub>
 </p>
 
 - **Access:** invitation only, through Voyager. Private previews run in Microsoft Foundry, GitHub Copilot and Amazon Bedrock, and invited customers can use it on Google Cloud.
