@@ -147,6 +147,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model](https://ppc.land/openai-rations-gpt-ada-but-chatgpt-already-has-a-critical-cyber-model/) - PPC Land traces the Critical cyber rating through six earlier OpenAI models and compares refusal and jailbreak scores with GPT-6.3 Astra.
 - [GPT-Ada Rehashes a Solved CPU Design Problem. Can It Reach the Chip Backend?](https://futurumgroup.com/insights/gpt-ada-rehashes-a-solved-cpu-design-problem-can-it-reach-the-chip-backend/) - Futurum compares the RISC-V result with open-source cores and commercial chip design tools, and lists what OpenAI left undisclosed.
 - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) - Peter Woit, a longtime string theory critic, rejects the M-theory preprint's research program but not Craig's chiral fermion work.
+- [Rally: a 40-second forest stage in 4K](https://github.com/NVlabs/nanolize/tree/code2video-rally) - NVlabs rebuilds OpenAI's Voyager rally demo in Blender with GPT-6.3 Astra, compares frames, and notes that OpenAI credits the original to a candidate model.
 
 ## Discussions
 
