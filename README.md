@@ -160,6 +160,7 @@ _Every channel is a private preview. Each one reviews the use case before granti
 - [GitHub Copilot](https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) 🤝 - Private preview for selected Copilot Business and Enterprise customers, in IDEs, the CLI, the cloud agent and github.com.
 - [Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/) 🤝 - Gated preview for AWS customers; OpenAI manages access, and current participants have already been notified.
 - [Google Cloud](https://x.com/googlecloud/status/2135032264203604356) 🤝 - Announcement on X: invited enterprise customers can run approved applications with GPT-Ada on Google Cloud.
+- [Requesting access to Voyager for your organization](https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization) 🎖️ - Help Center article: who can ask, how to register interest, and confirmation that ChatGPT Plus, Pro and Business plans do not include Voyager.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
@@ -216,6 +217,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [Cadence Stock Just Had Its Worst Day Since December 2008](https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/) - 24/7 Wall St. on the December 22 selloff in chip design software, weighing GPT-Ada against the export bill and other suggested causes.
 - [Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did](https://247wallst.com/investing/2026/12/23/analyst-says-openai-hit-chip-stocks-harder-than-congress-did-heres-why-amd-could-benefit/) - 24/7 Wall St. relays Wedbush's view that the kernel results weighed on chip stocks more than the export bill did.
 - [OpenAI launches invite-only Voyager program to build custom AI with enterprises](https://www.computerworld.com/article/4264281/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises-2.html) - Computerworld with Forrester, Omdia and Cybermedia Research analysts on how Voyager could compete with IT services firms.
+- [오픈AI 'GPT-에이다' 등장에…국내 반도체 설계 생태계 지각변동 예고](https://www.newsis.com/view/NISX20261223_0003920759) - Newsis, in Korean, on what the chip design results could mean for South Korea's chip startups and design houses, with a KAIST professor's view.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
