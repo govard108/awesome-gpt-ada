@@ -237,6 +237,7 @@ _Numbers OpenAI published on launch day, collected in one place. None has been r
 - [GPT-Ada Rehashes a Solved CPU Design Problem. Can It Reach the Chip Backend?](https://futurumgroup.com/insights/gpt-ada-rehashes-a-solved-cpu-design-problem-can-it-reach-the-chip-backend/) - Futurum compares the RISC-V result with open-source cores and commercial chip design tools, and lists what OpenAI left undisclosed.
 - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) - Peter Woit, a longtime string theory critic, rejects the M-theory preprint's research program but not Craig's chiral fermion work.
 - [Rally: a 40-second forest stage in 4K](https://github.com/NVlabs/nanolize/tree/code2video-rally) - NVlabs rebuilds OpenAI's Voyager rally demo in Blender with GPT-6.3 Astra, compares frames, and notes that OpenAI credits the original to a candidate model.
+- [What you're missing without access to OpenAI's GPT-Ada](https://techcentral.co.za/gpt-ada-vs-gpt-6-3-astra-openai/289904/) - TechCentral sets GPT-Ada beside GPT-6.3 Astra in nine tests and adds findings from Epoch AI and the UK AI Security Institute.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
