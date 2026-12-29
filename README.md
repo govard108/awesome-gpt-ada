@@ -136,6 +136,9 @@ OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager*
 - [How jillclimb was built](https://voyager-javascript.openai.chatgpt.site/) 🎖️ - Interactive log of the conversation between the developer and the agents that built the engine.
 - [A Frontier de Sitter model in M theory](https://arxiv.org/abs/2612.30255) - Preprint by De Luca, Silverstein and Torroba behind the accelerating-universe result; the paper itself credits "a frontier OpenAI model".
 - [Hamiltonian Formulation of Chiral Lattice Gauge Theories](https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf) 🎖️ - Preprint by Nathaniel Craig on simulating the Standard Model, obtained with "extensive assistance of GPT-Ada".
+- [From Six Images to a Playable Game in 45 Hours](https://higgsfield.ai/guides/riptide) 🤝 - Higgsfield's build log of RIPTIDE, an Unreal Engine action game coded by GPT-Ada, with prompts, problems, credit costs and project files.
+- [How We Made a CGI Fight Scene in 4 Days](https://higgsfield.ai/guides/east-reach) 🤝 - Higgsfield on East Reach, a 30-second Houdini film directed through chat with GPT-Ada, with GPU costs and ten lessons, including a scrapped 4K render.
+- [How we made a CGI car chase with AI](https://higgsfield.ai/guides/tokyo-night) 🤝 - Higgsfield breaks down three shots of Tokyo Night, a 22-second film GPT-Ada animated in Houdini, with render times and a smaller exercise for other agents.
 
 ### Videos
 
