@@ -20,7 +20,7 @@
 
 > Announcements, access channels, benchmarks, coverage and discussions about **GPT-Ada**, OpenAI's invite-only frontier model.
 
-OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager**, a program that gives selected companies and research groups early access to unreleased models. GPT-Ada is not in ChatGPT and has no public API: approved partners reach it through Codex, the OpenAI API and partner platforms. OpenAI rates it **Critical** for cybersecurity under its Preparedness Framework, the main reason given for the gated rollout.
+OpenAI introduced GPT-Ada on December 21, 2026, as the first model of **Voyager**, a program that gives selected companies and research groups early access to unreleased models. GPT-Ada is not part of ChatGPT Plus, Pro or Business and has no public API: approved partners reach it through Codex, the OpenAI API and partner platforms, and OpenAI limits ChatGPT access to approved Enterprise workspaces. OpenAI rates it **Critical** for cybersecurity under its Preparedness Framework, the main reason given for the gated rollout.
 
 <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/govard108/awesome-gpt-ada@main/media/awesome-gpt-ada-wide.mp4"><img src="media/tour.webp" width="100%" alt="Video: what OpenAI reports about GPT-Ada. Six results with one figure each"></a>
